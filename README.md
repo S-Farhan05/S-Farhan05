@@ -1,5 +1,5 @@
 <div align="center">
-
+  
 [![capsule](https://capsule-render.vercel.app/api?type=waving&height=180&text=Syed%20Farhan%20Iqbal&fontSize=48&color=0:0d0d1a,50:1a0a3d,100:0d0d1a&fontColor=c4b5fd&animation=fadeIn&fontAlignY=38&desc=Applied%20AI%20Engineer%20%E2%80%A2%20LLM%20Agents%20%E2%80%A2%20Full-Stack%20Builder&descAlignY=58&descSize=18&stroke=6C63FF&strokeWidth=1)](https://github.com/S-Farhan05)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&pause=2000&color=8B5CF6&center=true&vCenter=true&width=680&lines=The+best+AI+engineer+is+a+consistent+one.;RAG+pipelines+before+breakfast.;Automation+is+not+a+shortcut%2C+it%27s+a+superpower.;200%2B+commits+and+still+accelerating.;Intelligence+is+artificial.+The+grind+is+not.;From+Karachi+%E2%80%94+building+for+the+world.)](https://github.com/S-Farhan05)
@@ -28,7 +28,6 @@
 | ⚡ | 200+ commits · building every single day |
 
 </div>
-
 ---
 
 ## Tech Stack
