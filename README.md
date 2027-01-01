@@ -68,7 +68,6 @@
 ![Linux](https://img.shields.io/badge/Linux-1a1a2e?style=flat-square&logo=linux&logoColor=FCC624)
 ![GitHub Actions](https://img.shields.io/badge/Actions-6C63FF?style=flat-square&logo=githubactions&logoColor=white)
 ![MCP SDK](https://img.shields.io/badge/MCP_SDK-7C3AED?style=flat-square&logo=anthropic&logoColor=white)
-
 </td>
 </tr>
 </table>
